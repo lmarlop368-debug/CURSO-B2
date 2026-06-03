@@ -1,0 +1,1128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>zen</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260603091645K2KDUC</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260603091645GOZKQW</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Detectives de números</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Matemáticas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Laura Martín López</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Este proyecto persigue que el alumnado de primer ciclo de Educación Primaria pueda crear cuentos matemáticos, problemas ilustrados y pequeñas ilustraciones, y que refuerce saberes trabajando con wordwall a través de juegos interactivos. Se persigue que el alumnado objetivo sea capaz de desarrollar una competencia digital propia de esta edad, mejorar el razonamiento matemático, reforzar la atención y la memoria o incluso practicar de forma individualizada según su propio ritmo.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>zen</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780470995136</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpxqgjz9-3xzg4cox2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Detectives de números</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Detectives de números</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Detectives de números</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgjz9-3xzg4cox2</odePageId>
+      <odeBlockId>block-1779989759268-g21fdngww</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgjz9-3xzg4cox2</odePageId>
+          <odeBlockId>block-1779989759268-g21fdngww</odeBlockId>
+          <odeIdeviceId>idevice-1779989759265-u0snxh2fx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><img src="{{context_path}}/content/resources/detectives_de_numeros_portada.png" title="Dos niños detectives usando sus lupas" width="600" height="336" alt="Dos niños detectives usando sus lupas" /></p>
+<p style="text-align: center;"><span style="font-size: 10pt;" title="">Elaboración propia a partir de <a href="https://www.magnific.com/es/vector-gratis/detective-femenina-abrigo-marron-sombrero_25539542.htm#fromView=search&page=1&position=28&uuid=40d02f72-5e2a-4750-bfb6-bd0e55d3e296&query" target="_blank" rel="noopener">dos imágenes</a> de <a href="https://www.magnific.com/es/autor/brgfx" target="_blank" rel="noopener">brgfx</a> en <a href="https://www.magnific.com/es/app" target="_blank" rel="noopener">Magnific</a> (<a href="https://www.magnific.com/es/ai/docs/licenses-attribution#merchandise-license" target="_blank" rel="noopener">Licencia gratuita</a>).</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779989759265-u0snxh2fx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/detectives_de_numeros_portada.png\" title=\"Dos niños detectives usando sus lupas\" width=\"600\" height=\"336\" alt=\"Dos niños detectives usando sus lupas\" /></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt;\" title=\"\">Elaboración propia a partir de <a href=\"https://www.magnific.com/es/vector-gratis/detective-femenina-abrigo-marron-sombrero_25539542.htm#fromView=search&page=1&position=28&uuid=40d02f72-5e2a-4750-bfb6-bd0e55d3e296&query\" target=\"_blank\" rel=\"noopener\">dos imágenes</a> de <a href=\"https://www.magnific.com/es/autor/brgfx\" target=\"_blank\" rel=\"noopener\">brgfx</a> en <a href=\"https://www.magnific.com/es/app\" target=\"_blank\" rel=\"noopener\">Magnific</a> (<a href=\"https://www.magnific.com/es/ai/docs/licenses-attribution#merchandise-license\" target=\"_blank\" rel=\"noopener\">Licencia gratuita</a>).</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpxqgjzg-n5n3m449k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto (Tarea 2.1.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgjzg-n5n3m449k</odePageId>
+      <odeBlockId>block-1779868130774-ctimsi034</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgjzg-n5n3m449k</odePageId>
+          <odeBlockId>block-1779868130774-ctimsi034</odeBlockId>
+          <odeIdeviceId>idevice-1779868130770-7dryf7ks1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="960" height="570" src="https://docs.google.com/presentation/d/e/2PACX-1vSWmbGa8oar2S_6WWqV4oOTgva1nncyRupe9VvTgT8UcZryZSXpfTYFo8cXXxmcYg/pubembed?start=false&loop=false&delayms=3000" frameborder="0" allowfullscreen="allowfullscreen" mozallowfullscreen="mozallowfullscreen" webkitallowfullscreen="webkitallowfullscreen"></iframe></p>
+<p style="text-align: center;"><a href="https://canva.link/ptugiepnp46nf2z" target="_blank" title="" rel="noopener">Enlace a la misma presentación en versión Canva</a>.</p>
+<p>: <a href="https://canva.link/ptugiepnp46nf2z" target="_blank" rel="noopener" title="">CANVA</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779868130770-7dryf7ks1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"960\" height=\"570\" src=\"https://docs.google.com/presentation/d/e/2PACX-1vSWmbGa8oar2S_6WWqV4oOTgva1nncyRupe9VvTgT8UcZryZSXpfTYFo8cXXxmcYg/pubembed?start=false&loop=false&delayms=3000\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\"></iframe></p>\n<p style=\"text-align: center;\"><a href=\"https://canva.link/ptugiepnp46nf2z\" target=\"_blank\" title=\"\" rel=\"noopener\">Enlace a la misma presentación en versión Canva</a>.</p>\n<p>: <a href=\"https://canva.link/ptugiepnp46nf2z\" target=\"_blank\" rel=\"noopener\" title=\"\">CANVA</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpxqgjzi-dnrf6uvko</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final (Tarea 4.1.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgjzi-dnrf6uvko</odePageId>
+      <odeBlockId>block-1779866912264-h60m5qg1k</odeBlockId>
+      <blockName>Herramientas para el producto final</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgjzi-dnrf6uvko</odePageId>
+          <odeBlockId>block-1779866912264-h60m5qg1k</odeBlockId>
+          <odeIdeviceId>idevice-1779866912243-ger88fi7q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Título del hilo</strong>: Herramienta propuesta para el proyecto de 1º de primaria en el área de matemáticas.</p>
+<p><strong>Herramienta propuesta</strong>: bookcreator.com y wordwall.net</p>
+<p><strong>Objetivo de uso</strong>: al ser alumnos/as de primero, tenemos que buscar aplicaciones o páginas fáciles de manejar y que se les pueda ayudar a manejar fácilmente.</p>
+<p>El  alumnado podrá crear cuentos matemáticos, problemas ilustrados y pequeñas ilustraciones. Además, para reforzar saberes trabajaremos con wordwall a través de juegos interactivos.</p>
+<p>El objetivo principal es que sean capaces de desarrollar una competencia digital propia de esta edad, mejorar el razonamiento matemático, reforzar la atención y la memoria o incluso practicar de forma individualizada según el ritmo de cada alumno.</p>
+<p><strong>Justificación de la elección</strong>:</p>
+<ul>
+<li>Versatilidad: son herramientas que permiten adaptar las actividades lúdicas e interactivas a diferentes niveles, áreas y estilos de aprendizaje de forma sencilla.</li>
+<li>Contexto y disponibilidad: ambas herramientas se pueden utilizar desde cualquier dispositivo Tablet u ordenador o incluso pizarra digital para guiar al alumnado</li>
+<li>Edad: ambas son muy intuitivas y fáciles de manejar, incluso en alumnos tan pequeños.</li>
+<li>Competencia digital: el uso de herramientas digitales en esta etapa hace que desarrolle una buena competencia digital, además de reforzar contenidos y crear materiales manipulativos y visuales.</li>
+<li>Colaboración: este tipo de herramientas hace que se trabaje de manera cooperativa y colaborativa, fomentando la autonomía en esta edad tan temprana.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779866912243-ger88fi7q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Título del hilo</strong>: Herramienta propuesta para el proyecto de 1º de primaria en el área de matemáticas.</p>\n<p><strong>Herramienta propuesta</strong>: bookcreator.com y wordwall.net</p>\n<p><strong>Objetivo de uso</strong>: al ser alumnos/as de primero, tenemos que buscar aplicaciones o páginas fáciles de manejar y que se les pueda ayudar a manejar fácilmente.</p>\n<p>El  alumnado podrá crear cuentos matemáticos, problemas ilustrados y pequeñas ilustraciones. Además, para reforzar saberes trabajaremos con wordwall a través de juegos interactivos.</p>\n<p>El objetivo principal es que sean capaces de desarrollar una competencia digital propia de esta edad, mejorar el razonamiento matemático, reforzar la atención y la memoria o incluso practicar de forma individualizada según el ritmo de cada alumno.</p>\n<p><strong>Justificación de la elección</strong>:</p>\n<ul>\n<li>Versatilidad: son herramientas que permiten adaptar las actividades lúdicas e interactivas a diferentes niveles, áreas y estilos de aprendizaje de forma sencilla.</li>\n<li>Contexto y disponibilidad: ambas herramientas se pueden utilizar desde cualquier dispositivo Tablet u ordenador o incluso pizarra digital para guiar al alumnado</li>\n<li>Edad: ambas son muy intuitivas y fáciles de manejar, incluso en alumnos tan pequeños.</li>\n<li>Competencia digital: el uso de herramientas digitales en esta etapa hace que desarrolle una buena competencia digital, además de reforzar contenidos y crear materiales manipulativos y visuales.</li>\n<li>Colaboración: este tipo de herramientas hace que se trabaje de manera cooperativa y colaborativa, fomentando la autonomía en esta edad tan temprana.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpxqgjzk-8x2vmdg7b</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Licencias y seguridad digital</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Licencias y seguridad digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y seguridad (Tarea 2.3.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Licencias y seguridad digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgjzk-8x2vmdg7b</odePageId>
+      <odeBlockId>block-1779868362666-ejdr4l5mv</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgjzk-8x2vmdg7b</odePageId>
+          <odeBlockId>block-1779868362666-ejdr4l5mv</odeBlockId>
+          <odeIdeviceId>idevice-1779868362664-pt48n7ww7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><img src="{{context_path}}/content/resources/protege_tus_derechos_completo.png" title="Protege tus derechos" width="1071" height="2585" alt="Protege tus derechos" /></p>
+<p style="text-align: center;"><a href="https://drive.google.com/file/d/1IUxwZ5wLKlOBQ4NQ-RRi99Z_sI4KqJey/view?usp=sharing" target="_blank" title="" rel="noopener">Enlace para descargar la misma infografía</a>.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779868362664-pt48n7ww7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/protege_tus_derechos_completo.png\" title=\"Protege tus derechos\" width=\"1071\" height=\"2585\" alt=\"Protege tus derechos\" /></p>\n<p style=\"text-align: center;\"><a href=\"https://drive.google.com/file/d/1IUxwZ5wLKlOBQ4NQ-RRi99Z_sI4KqJey/view?usp=sharing\" target=\"_blank\" title=\"\" rel=\"noopener\">Enlace para descargar la misma infografía</a>.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpxqgjzq-w13jiezra</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Recursos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos (Tarea 5.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgjzq-w13jiezra</odePageId>
+      <odeBlockId>block-1779867294909-0l40xkpti</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgjzq-w13jiezra</odePageId>
+          <odeBlockId>block-1779867294909-0l40xkpti</odeBlockId>
+          <odeIdeviceId>idevice-1779867294894-iz5j87bo2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p></p>
+<p>Recursos para el alumnado:</p>
+<p style="text-align: center;"><a href="https://padlet.com/lmarlop368/nuestras-pequenas-matematicas-vj5j0tjepftd3y76" target="_blank" rel="noopener" title="">PADLET</a></p>
+<p>Recursos para el profesorado:</p>
+<p style="text-align: center;"><a href="https://www.symbaloo.com/shared/AAAAA0nY7BAAA41_W3euqg==" target="_blank" rel="noopener" title="">SYMBALOO</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779867294894-iz5j87bo2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p></p>\n<p>Recursos para el alumnado:</p>\n<p style=\"text-align: center;\"><a href=\"https://padlet.com/lmarlop368/nuestras-pequenas-matematicas-vj5j0tjepftd3y76\" target=\"_blank\" rel=\"noopener\" title=\"\">PADLET</a></p>\n<p>Recursos para el profesorado:</p>\n<p style=\"text-align: center;\"><a href=\"https://www.symbaloo.com/shared/AAAAA0nY7BAAA41_W3euqg==\" target=\"_blank\" rel=\"noopener\" title=\"\">SYMBALOO</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpxqgjzr-n956oimrb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Guía didáctica</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación (Tarea 6.1.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgjzr-n956oimrb</odePageId>
+      <odeBlockId>block-1779868645537-y21wvs66e</odeBlockId>
+      <blockName></blockName>
+      <iconName>case</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgjzr-n956oimrb</odePageId>
+          <odeBlockId>block-1779868645537-y21wvs66e</odeBlockId>
+          <odeIdeviceId>idevice-1779868645525-umzg3mrl5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><img src="{{context_path}}/content/resources/criterios_de_evaluacion_completa.png" title="Asignación de los criterios de evaluación a las tareas" width="1000" height="1441" alt="Asignación de los criterios de evaluación a las tareas" /><br /></p>
+<p style="text-align: center;"><a href="https://docs.google.com/document/d/1oFwb4fLVxyMVvFFJAn7uf6lz_saiSLWTMDXbRk3O7P4/edit?usp=sharing" target="_blank" rel="noopener" title="">Enlace para descargar los criterios de evaluación y tareas</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779868645525-umzg3mrl5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/criterios_de_evaluacion_completa.png\" title=\"Asignación de los criterios de evaluación a las tareas\" width=\"1000\" height=\"1441\" alt=\"Asignación de los criterios de evaluación a las tareas\" /><br /></p>\n<p style=\"text-align: center;\"><a href=\"https://docs.google.com/document/d/1oFwb4fLVxyMVvFFJAn7uf6lz_saiSLWTMDXbRk3O7P4/edit?usp=sharing\" target=\"_blank\" rel=\"noopener\" title=\"\">Enlace para descargar los criterios de evaluación y tareas</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpxqgk08-p7ka82ka0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Línea temporal</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal (Tarea 7.1.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgk08-p7ka82ka0</odePageId>
+      <odeBlockId>block-1779868431868-dixi3aa8s</odeBlockId>
+      <blockName>Línea temporal</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgk08-p7ka82ka0</odePageId>
+          <odeBlockId>block-1779868431868-dixi3aa8s</odeBlockId>
+          <odeIdeviceId>idevice-1779868431858-35epusp0u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><img src="{{context_path}}/content/resources/linea_temporal_laura_martin (1).png" title="Línea temporal" width="1134" height="3848" alt="Línea temporal" /></p>
+<p style="text-align: center;"><a href="https://drive.google.com/file/d/1Qtu60ZKQxba9gkpdPH7p6tYsts7AGxCg/view?usp=sharing" target="_blank" rel="noopener" title="">Enlace para descargar la línea de tiempo</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779868431858-35epusp0u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/linea_temporal_laura_martin (1).png\" title=\"Línea temporal\" width=\"1134\" height=\"3848\" alt=\"Línea temporal\" /></p>\n<p style=\"text-align: center;\"><a href=\"https://drive.google.com/file/d/1Qtu60ZKQxba9gkpdPH7p6tYsts7AGxCg/view?usp=sharing\" target=\"_blank\" rel=\"noopener\" title=\"\">Enlace para descargar la línea de tiempo</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpxqgk0d-zrcnp21f4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgk0d-zrcnp21f4</odePageId>
+      <odeBlockId>block-1779869285106-5psei8hjq</odeBlockId>
+      <blockName>Justificación de los instrumentos de evaluación</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgk0d-zrcnp21f4</odePageId>
+          <odeBlockId>block-1779869285106-5psei8hjq</odeBlockId>
+          <odeIdeviceId>idevice-1779869285100-a0q3bugkw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>RÚBRICA DE OBSERVACIÓN. </strong>Con este instrumento de evaluación se podrá evaluar:<br />- Resolución de problemas sencillos<br />- Cálculo mental<br />- Participación en las actividades<br />- Trabajo cooperativo<br />- Uso correcto del material</p>
+<p>Se utilizará durante el desarrollo de las actividades: Escape room, bingo matemático, laberinto matemático.</p>
+<p>Obtenemos los datos mediante observación directa del alumnado mientras realiza las tareas.</p>
+<p>Los resultados se registrarán en una tabla de niveles:<br />- Excelente<br />- Adecuado<br />- En proceso<br />- Necesita ayuda</p>
+<p><br /></p>
+<p><strong>DIANA DE AUTOEVALUACIÓN. </strong>Con este instrumento evaluaremos:<br />- Su esfuerzo<br />- Su participación<br />- Lo que ha aprendido<br />- Cómo se ha sentido durante las actividades</p>
+<p>Se utilizará este instrumento al finalizar cada actividad o sesión. Cada alumno coloreará una diana según cómo crea que ha trabajado, así obtendremos los datos.</p>
+<p>Los resultados me permitirán conocer:<br />- Motivación del alumnado<br />- Dificultades percibidas<br />- Nivel de satisfacción<br />- Aspectos a reforzar</p>
+<p><br /></p>
+<p><strong>VARIABLES A TENER EN CUENTA. </strong>Durante la evaluación se tendrán en cuenta posibles variables como:<br />- Diferentes ritmos de aprendizaje<br />- Necesidades específicas de apoyo educativo<br />- Nivel de atención y motivación<br />- Dificultades en comprensión lectora<br />- Necesidad de apoyos visuales o manipulativos</p>
+<p><br />Para atender a la diversidad se realizarán:<br />- Adaptaciones de dificultad<br />- Uso de material manipulativo<br />- Grupos heterogéneos<br />- Apoyos visuales y pictogramas<br />- Refuerzo individualizado</p>
+<p><br /><strong>FINALIDAD DE LA EVALUACIÓN. </strong>La información obtenida servirá para:<br />- Mejorar la práctica docente<br />- Adaptar actividades<br />- Detectar dificultades<br />- Reforzar aprendizajes<br />- Favorecer el progreso del alumnado</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779869285100-a0q3bugkw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>RÚBRICA DE OBSERVACIÓN. </strong>Con este instrumento de evaluación se podrá evaluar:<br />- Resolución de problemas sencillos<br />- Cálculo mental<br />- Participación en las actividades<br />- Trabajo cooperativo<br />- Uso correcto del material</p>\n<p>Se utilizará durante el desarrollo de las actividades: Escape room, bingo matemático, laberinto matemático.</p>\n<p>Obtenemos los datos mediante observación directa del alumnado mientras realiza las tareas.</p>\n<p>Los resultados se registrarán en una tabla de niveles:<br />- Excelente<br />- Adecuado<br />- En proceso<br />- Necesita ayuda</p>\n<p><br /></p>\n<p><strong>DIANA DE AUTOEVALUACIÓN. </strong>Con este instrumento evaluaremos:<br />- Su esfuerzo<br />- Su participación<br />- Lo que ha aprendido<br />- Cómo se ha sentido durante las actividades</p>\n<p>Se utilizará este instrumento al finalizar cada actividad o sesión. Cada alumno coloreará una diana según cómo crea que ha trabajado, así obtendremos los datos.</p>\n<p>Los resultados me permitirán conocer:<br />- Motivación del alumnado<br />- Dificultades percibidas<br />- Nivel de satisfacción<br />- Aspectos a reforzar</p>\n<p><br /></p>\n<p><strong>VARIABLES A TENER EN CUENTA. </strong>Durante la evaluación se tendrán en cuenta posibles variables como:<br />- Diferentes ritmos de aprendizaje<br />- Necesidades específicas de apoyo educativo<br />- Nivel de atención y motivación<br />- Dificultades en comprensión lectora<br />- Necesidad de apoyos visuales o manipulativos</p>\n<p><br />Para atender a la diversidad se realizarán:<br />- Adaptaciones de dificultad<br />- Uso de material manipulativo<br />- Grupos heterogéneos<br />- Apoyos visuales y pictogramas<br />- Refuerzo individualizado</p>\n<p><br /><strong>FINALIDAD DE LA EVALUACIÓN. </strong>La información obtenida servirá para:<br />- Mejorar la práctica docente<br />- Adaptar actividades<br />- Detectar dificultades<br />- Reforzar aprendizajes<br />- Favorecer el progreso del alumnado</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpxqgk0d-zrcnp21f4</odePageId>
+      <odeBlockId>block-1779994798356-p8mhuwn7c</odeBlockId>
+      <blockName>Rúbrica de evaluación</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgk0d-zrcnp21f4</odePageId>
+          <odeBlockId>block-1779994798356-p8mhuwn7c</odeBlockId>
+          <odeIdeviceId>idevice-1779865459543-n5hz232uq</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rubric-IDevice"><div class="rubric"><div class="exe-rubrics-DataGame js-hidden">%7B%22typeGame%22%3A%22Rubric%22%2C%22version%22%3A2%2C%22id%22%3A%22idevice-1779865459543-n5hz232uq%22%2C%22table%22%3A%7B%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22Resuelve%20operaciones%22%2C%22Participa%20activamente%22%2C%22Trabajo%20en%20equipo%22%2C%22Uso%20del%20material%22%5D%2C%22scores%22%3A%5B%22Excelente%22%2C%22Adecuado%22%2C%22En%20proceso%22%2C%22Necesita%20ayuda%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Resuelve%20todas%20correctamente%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Comete%20pocos%20errores%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Necesita%20ayuda%20ocasional%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Necesita%20mucha%20ayuda%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Participa%20siempre%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Participa%20normalmente%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Participa%20poco%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Apenas%20participa%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Coopera%20y%20ayuda%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Coopera%20adecuadamente%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22A%20vece%20coopera%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22No%20coopera%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Lo%20usa%20correctamente%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Alg%FAn%20despiste%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Necesita%20recordatorios%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Uso%20inadecuado%22%7D%5D%5D%7D%2C%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22Resuelve%20operaciones%22%2C%22Participa%20activamente%22%2C%22Trabajo%20en%20equipo%22%2C%22Uso%20del%20material%22%5D%2C%22scores%22%3A%5B%22Excelente%22%2C%22Adecuado%22%2C%22En%20proceso%22%2C%22Necesita%20ayuda%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Resuelve%20todas%20correctamente%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Comete%20pocos%20errores%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Necesita%20ayuda%20ocasional%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Necesita%20mucha%20ayuda%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Participa%20siempre%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Participa%20normalmente%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Participa%20poco%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Apenas%20participa%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Coopera%20y%20ayuda%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Coopera%20adecuadamente%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22A%20vece%20coopera%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22No%20coopera%22%7D%5D%2C%5B%7B%22weight%22%3A%222.5%22%2C%22text%22%3A%22Lo%20usa%20correctamente%22%7D%2C%7B%22weight%22%3A%221.75%22%2C%22text%22%3A%22Alg%FAn%20despiste%22%7D%2C%7B%22weight%22%3A%221.50%22%2C%22text%22%3A%22Necesita%20recordatorios%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Uso%20inadecuado%22%7D%5D%5D%2C%22visible-info%22%3Atrue%2C%22i18n%22%3A%7B%22rubric%22%3A%22R%FAbrica%22%2C%22activity%22%3A%22Actividad%22%2C%22name%22%3A%22Nombre%22%2C%22date%22%3A%22Fecha%22%2C%22score%22%3A%22Puntuaci%F3n%22%2C%22notes%22%3A%22Notas%22%2C%22download%22%3A%22Descargar%22%2C%22msgDelete%22%3A%22%BFSeguro%20que%20desea%20borrar%20todos%20los%20campos%20del%20formulario%3F%22%2C%22reset%22%3A%22Reiniciar%22%2C%22print%22%3A%22Imprimir%22%2C%22apply%22%3A%22Aplicar%22%2C%22newWindow%22%3A%22Ventana%20nueva%22%2C%22msgEndGameScore%22%3A%22Completa%20la%20r%FAbrica%20antes%20de%20guardar%20tu%20puntuaci%F3n.%22%2C%22msgScoreScorm%22%3A%22La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20%20de%20un%20paquete%20SCORM.%22%2C%22msgOnlySaveScore%22%3A%22%A1Solo%20puede%20guardar%20la%20puntuaci%F3n%20una%20vez%21%22%2C%22msgYouScore%22%3A%22Su%20puntuaci%F3n%22%2C%22msgOnlySaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20despu%E9s%20de%20cada%20cambio.%20Solo%20puedes%20completarla%20una%20vez.%22%2C%22msgSaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20autom%E1ticamente%20despu%E9s%20de%20cada%20cambio.%22%2C%22msgSeveralScore%22%3A%22Puede%20guardar%20la%20puntuaci%F3n%20tantas%20veces%20como%20quiera%22%2C%22msgYouLastScore%22%3A%22La%20%FAltima%20puntuaci%F3n%20guardada%20es%22%2C%22msgActityComply%22%3A%22Ya%20ha%20realizado%20esta%20actividad.%22%2C%22msgPlaySeveralTimes%22%3A%22Puede%20realizar%20esta%20actividad%20cuantas%20veces%20quiera%22%2C%22msgScore%22%3A%22Puntuaci%F3n%22%2C%22msgWeight%22%3A%22Peso%22%7D%2C%22isScorm%22%3A0%2C%22textButtonScorm%22%3A%22Guardar%20la%20puntuaci%F3n%22%2C%22repeatActivity%22%3Atrue%2C%22weighted%22%3A100%7D</div><ul class="exe-rubrics-strings"><li class="rubric">Rúbrica</li><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="download">Descargar</li><li class="msgDelete">¿Seguro que desea borrar todos los campos del formulario?</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li><li class="msgEndGameScore">Completa la rúbrica antes de guardar tu puntuación.</li><li class="msgScoreScorm">La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.</li><li class="msgOnlySaveScore">¡Solo puede guardar la puntuación una vez!</li><li class="msgYouScore">Su puntuación</li><li class="msgOnlySaveAuto">Tu puntuación se guardará después de cada cambio. Solo puedes completarla una vez.</li><li class="msgSaveAuto">Tu puntuación se guardará automáticamente después de cada cambio.</li><li class="msgSeveralScore">Puede guardar la puntuación tantas veces como quiera</li><li class="msgYouLastScore">La última puntuación guardada es</li><li class="msgActityComply">Ya ha realizado esta actividad.</li><li class="msgPlaySeveralTimes">Puede realizar esta actividad cuantas veces quiera</li><li class="msgScore">Puntuación</li><li class="msgWeight">Peso</li></ul></div><div class="exe-rubrics-richtext-data sr-av"><span class="exe-rubrics-instructions-data"></span><span class="exe-rubrics-text-after-data"></span></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpxqgk0d-zrcnp21f4</odePageId>
+      <odeBlockId>block-1779995718382-bxhwtsgfj</odeBlockId>
+      <blockName>Diana de autoevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgk0d-zrcnp21f4</odePageId>
+          <odeBlockId>block-1779995718382-bxhwtsgfj</odeBlockId>
+          <odeIdeviceId>idevice-1779995718380-pni4dl7hn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><img src="{{context_path}}/content/resources/diana de autoevaluación.png" title="Diana de autoevaluación" width="628" height="538" alt="Diana de autoevaluación" /></p>
+<p style="text-align: center;"><a href="{{context_path}}/content/resources/diana de autoevaluación.png" title="diana de autoevaluación.png" target="_blank" rel="noopener">Descargar la diana de autoevaluación</a>.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779995718380-pni4dl7hn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/diana de autoevaluación.png\" title=\"Diana de autoevaluación\" width=\"628\" height=\"538\" alt=\"Diana de autoevaluación\" /></p>\n<p style=\"text-align: center;\"><a href=\"{{context_path}}/content/resources/diana de autoevaluación.png\" title=\"diana de autoevaluación.png\" target=\"_blank\" rel=\"noopener\">Descargar la diana de autoevaluación</a>.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpxqgk0g-eqnkg3ehe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Créditos y archivo fuente</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Créditos y archivo fuente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>8. Créditos y archivo fuente</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpxqgk0g-eqnkg3ehe</odePageId>
+      <odeBlockId>block-1779995962391-7klztt7ua</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpxqgk0g-eqnkg3ehe</odePageId>
+          <odeBlockId>block-1779995962391-7klztt7ua</odeBlockId>
+          <odeIdeviceId>idevice-1779995962389-jprr7t5l2</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Detectives de números</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Este proyecto persigue que el alumnado de primer ciclo de Educación Primaria pueda crear cuentos matemáticos, problemas ilustrados y pequeñas ilustraciones, y que refuerce saberes trabajando con wordwall a través de juegos interactivos. Se persigue que el alumnado objetivo sea capaz de desarrollar una competencia digital propia de esta edad, mejorar el razonamiento matemático, reforzar la atención y la memoria o incluso practicar de forma individualizada según su propio ritmo.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Laura Martín López</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - non commercial - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
